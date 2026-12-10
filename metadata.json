@@ -1,0 +1,6 @@
+{
+  "name": "RAKSHA — Disaster Intelligence & Triage",
+  "description": "Multilingual emergency message triage, five-agent structured extraction, evidence-based deduplication, and human-verified incident operations dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
